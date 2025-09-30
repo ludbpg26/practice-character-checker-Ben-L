@@ -1,0 +1,5 @@
+const readline = require('readline-sync');
+
+let question = readline.question("What character is at index 2 in the word, umbrella?");
+let char = "umbrella[2]";
+console.log(char); //Output: r
